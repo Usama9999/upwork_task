@@ -1,0 +1,18 @@
+{
+    "persons": [
+        {
+            "first_name": "Friedrich",
+            "last_name": "Schmidt",
+            "birth_date": "1890-05-12",
+            "birth_place": "Berlin, Germany",
+            "last_known_address": "12 Hauptstr., Berlin"
+        },
+        {
+            "first_name": "Friedrich",
+            "last_name": "Schmidt",
+            "birth_date": "1890-05-12",
+            "birth_place": "Berlin, Germany",
+            "last_known_address": "12 Hauptstr., Berlin"
+        }
+    ]
+}
